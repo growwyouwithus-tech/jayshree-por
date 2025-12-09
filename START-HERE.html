@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Premium Real Estate Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #38BDF8;
+        }
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            background: #38BDF8;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(56, 189, 248, 0.5);
+        }
+        .features {
+            margin: 3rem 0;
+            text-align: left;
+        }
+        .features h2 {
+            color: #38BDF8;
+            margin-bottom: 1rem;
+        }
+        .features ul {
+            list-style: none;
+        }
+        .features li {
+            padding: 0.5rem 0;
+            padding-left: 2rem;
+            position: relative;
+        }
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #38BDF8;
+            font-weight: bold;
+        }
+        .note {
+            background: rgba(56, 189, 248, 0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+            border-left: 4px solid #38BDF8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏢 Premium Real Estate</h1>
+        <p>Welcome to your complete portfolio website!</p>
+        
+        <div class="features">
+            <h2>📋 What's Included:</h2>
+            <ul>
+                <li>Home Page with 3D Three.js Background</li>
+                <li>About Us Page</li>
+                <li>Our Projects Page</li>
+                <li>Project Detail Page with Plots Table</li>
+                <li>Vision & Mission Page</li>
+                <li>Work With Us (Agent Registration) Page</li>
+                <li>Contact Us Page</li>
+                <li>Fully Responsive Design</li>
+                <li>Working Forms & Modals</li>
+                <li>Dummy JSON Data for Projects & Plots</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="btn">🚀 Launch Website</a>
+
+        <div class="note">
+            <strong>💡 Quick Tip:</strong> For the best experience, use a modern browser (Chrome, Firefox, Edge, Safari). 
+            The 3D effects work best on desktop/laptop devices.
+        </div>
+
+        <div class="note" style="margin-top: 1rem;">
+            <strong>📖 Documentation:</strong> Check README.md file for detailed information about customization, 
+            data structure, and how to add new projects.
+        </div>
+    </div>
+</body>
+</html>

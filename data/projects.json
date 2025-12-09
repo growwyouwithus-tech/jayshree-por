@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "name": "Green Valley Residency",
+        "location": "Sector 15, New Town",
+        "description": "Premium residential plots with modern amenities and lush green surroundings",
+        "fullDescription": "Green Valley Residency is a premium gated community offering spacious residential plots in a serene environment. The project features wide roads, 24/7 security, underground electricity, and water supply. Located in the heart of New Town with excellent connectivity to schools, hospitals, and shopping centers.",
+        "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=600&fit=crop"
+    },
+    {
+        "id": 2,
+        "name": "Sunrise Heights",
+        "location": "Highway Road, City Center",
+        "description": "Luxurious plots near highway with excellent connectivity and infrastructure",
+        "fullDescription": "Sunrise Heights offers premium plots strategically located on the highway with unmatched connectivity. The project boasts world-class infrastructure including wide concrete roads, street lights, parks, and community centers. Perfect for those seeking a blend of urban convenience and peaceful living.",
+        "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&h=600&fit=crop"
+    },
+    {
+        "id": 3,
+        "name": "Royal Gardens",
+        "location": "Lake View Area, South Zone",
+        "description": "Exclusive villa plots with lake view and premium facilities",
+        "fullDescription": "Royal Gardens presents exclusive villa plots with breathtaking lake views. This ultra-premium project features landscaped gardens, jogging tracks, children's play area, and a clubhouse. Each plot is designed to offer maximum privacy and luxury living experience.",
+        "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=600&fit=crop"
+    },
+    {
+        "id": 4,
+        "name": "Metro Park Extension",
+        "location": "Metro Station Road, North City",
+        "description": "Commercial and residential plots near metro station with high ROI potential",
+        "fullDescription": "Metro Park Extension is a mixed-use development offering both commercial and residential plots near the metro station. This project promises high returns on investment with excellent footfall and connectivity. Ideal for businesses and homeowners looking for appreciation and convenience.",
+        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=600&fit=crop"
+    },
+    {
+        "id": 5,
+        "name": "Paradise Valley",
+        "location": "Hill View Road, East District",
+        "description": "Scenic plots with hill view, perfect for weekend homes and retirement",
+        "fullDescription": "Paradise Valley offers scenic plots with stunning hill views, perfect for building your dream weekend home or retirement villa. The project features eco-friendly development, rainwater harvesting, solar street lights, and organic farming areas. Experience tranquility and nature at its best.",
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop"
+    },
+    {
+        "id": 6,
+        "name": "Smart City Enclave",
+        "location": "IT Park Road, Tech Zone",
+        "description": "Modern smart plots with IoT integration and sustainable features",
+        "fullDescription": "Smart City Enclave is a futuristic residential project with IoT-enabled infrastructure. Features include smart street lights, automated waste management, EV charging stations, and high-speed fiber internet. Perfect for tech-savvy homeowners who value innovation and sustainability.",
+        "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop"
+    },
+    {
+        "id": 7,
+        "name": "Golden Meadows",
+        "location": "Airport Road, West End",
+        "description": "Premium plots near airport with rapid development and appreciation",
+        "fullDescription": "Golden Meadows offers premium residential plots strategically located near the airport. The area is witnessing rapid development with new commercial hubs, hotels, and business centers. Excellent investment opportunity with guaranteed appreciation and rental income potential.",
+        "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&h=600&fit=crop"
+    },
+    {
+        "id": 8,
+        "name": "Riverside Retreat",
+        "location": "River Bank Road, Greenfield",
+        "description": "Serene plots along the riverside with natural beauty and peace",
+        "fullDescription": "Riverside Retreat presents exclusive plots along the picturesque riverbank. Enjoy morning walks by the river, bird watching, and a pollution-free environment. The project includes riverside promenade, meditation zones, and eco-parks. Perfect for nature lovers seeking peace and serenity.",
+        "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=600&fit=crop"
+    }
+]

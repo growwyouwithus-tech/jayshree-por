@@ -1,0 +1,326 @@
+[
+    {
+        "projectId": 1,
+        "plotNo": "A-101",
+        "dimensions": "30x40",
+        "area": "1200",
+        "facing": "East",
+        "price": 2400000,
+        "status": "Available"
+    },
+    {
+        "projectId": 1,
+        "plotNo": "A-102",
+        "dimensions": "30x50",
+        "area": "1500",
+        "facing": "North",
+        "price": 3000000,
+        "status": "Available"
+    },
+    {
+        "projectId": 1,
+        "plotNo": "A-103",
+        "dimensions": "40x60",
+        "area": "2400",
+        "facing": "East",
+        "price": 4800000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 1,
+        "plotNo": "A-104",
+        "dimensions": "30x40",
+        "area": "1200",
+        "facing": "West",
+        "price": 2200000,
+        "status": "Available"
+    },
+    {
+        "projectId": 1,
+        "plotNo": "A-105",
+        "dimensions": "35x45",
+        "area": "1575",
+        "facing": "South",
+        "price": 2800000,
+        "status": "Available"
+    },
+    {
+        "projectId": 1,
+        "plotNo": "A-106",
+        "dimensions": "30x50",
+        "area": "1500",
+        "facing": "North",
+        "price": 3100000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 2,
+        "plotNo": "B-201",
+        "dimensions": "40x60",
+        "area": "2400",
+        "facing": "North",
+        "price": 5500000,
+        "status": "Available"
+    },
+    {
+        "projectId": 2,
+        "plotNo": "B-202",
+        "dimensions": "35x50",
+        "area": "1750",
+        "facing": "East",
+        "price": 3800000,
+        "status": "Available"
+    },
+    {
+        "projectId": 2,
+        "plotNo": "B-203",
+        "dimensions": "30x40",
+        "area": "1200",
+        "facing": "West",
+        "price": 2600000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 2,
+        "plotNo": "B-204",
+        "dimensions": "50x60",
+        "area": "3000",
+        "facing": "North",
+        "price": 7200000,
+        "status": "Available"
+    },
+    {
+        "projectId": 2,
+        "plotNo": "B-205",
+        "dimensions": "30x45",
+        "area": "1350",
+        "facing": "East",
+        "price": 2900000,
+        "status": "Available"
+    },
+    {
+        "projectId": 3,
+        "plotNo": "C-301",
+        "dimensions": "50x80",
+        "area": "4000",
+        "facing": "North",
+        "price": 12000000,
+        "status": "Available"
+    },
+    {
+        "projectId": 3,
+        "plotNo": "C-302",
+        "dimensions": "60x80",
+        "area": "4800",
+        "facing": "East",
+        "price": 14500000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 3,
+        "plotNo": "C-303",
+        "dimensions": "50x70",
+        "area": "3500",
+        "facing": "North",
+        "price": 10500000,
+        "status": "Available"
+    },
+    {
+        "projectId": 3,
+        "plotNo": "C-304",
+        "dimensions": "55x75",
+        "area": "4125",
+        "facing": "West",
+        "price": 11000000,
+        "status": "Available"
+    },
+    {
+        "projectId": 4,
+        "plotNo": "D-401",
+        "dimensions": "25x40",
+        "area": "1000",
+        "facing": "North",
+        "price": 3500000,
+        "status": "Available"
+    },
+    {
+        "projectId": 4,
+        "plotNo": "D-402",
+        "dimensions": "30x40",
+        "area": "1200",
+        "facing": "East",
+        "price": 4200000,
+        "status": "Available"
+    },
+    {
+        "projectId": 4,
+        "plotNo": "D-403",
+        "dimensions": "20x30",
+        "area": "600",
+        "facing": "South",
+        "price": 2400000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 4,
+        "plotNo": "D-404",
+        "dimensions": "25x50",
+        "area": "1250",
+        "facing": "North",
+        "price": 4500000,
+        "status": "Available"
+    },
+    {
+        "projectId": 4,
+        "plotNo": "D-405",
+        "dimensions": "30x50",
+        "area": "1500",
+        "facing": "East",
+        "price": 5200000,
+        "status": "Available"
+    },
+    {
+        "projectId": 5,
+        "plotNo": "E-501",
+        "dimensions": "40x60",
+        "area": "2400",
+        "facing": "North",
+        "price": 4800000,
+        "status": "Available"
+    },
+    {
+        "projectId": 5,
+        "plotNo": "E-502",
+        "dimensions": "50x70",
+        "area": "3500",
+        "facing": "East",
+        "price": 6500000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 5,
+        "plotNo": "E-503",
+        "dimensions": "35x50",
+        "area": "1750",
+        "facing": "West",
+        "price": 3200000,
+        "status": "Available"
+    },
+    {
+        "projectId": 5,
+        "plotNo": "E-504",
+        "dimensions": "45x65",
+        "area": "2925",
+        "facing": "North",
+        "price": 5500000,
+        "status": "Available"
+    },
+    {
+        "projectId": 6,
+        "plotNo": "F-601",
+        "dimensions": "30x40",
+        "area": "1200",
+        "facing": "East",
+        "price": 3600000,
+        "status": "Available"
+    },
+    {
+        "projectId": 6,
+        "plotNo": "F-602",
+        "dimensions": "35x45",
+        "area": "1575",
+        "facing": "North",
+        "price": 4500000,
+        "status": "Available"
+    },
+    {
+        "projectId": 6,
+        "plotNo": "F-603",
+        "dimensions": "40x50",
+        "area": "2000",
+        "facing": "East",
+        "price": 6000000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 6,
+        "plotNo": "F-604",
+        "dimensions": "30x45",
+        "area": "1350",
+        "facing": "South",
+        "price": 3800000,
+        "status": "Available"
+    },
+    {
+        "projectId": 7,
+        "plotNo": "G-701",
+        "dimensions": "40x60",
+        "area": "2400",
+        "facing": "North",
+        "price": 7200000,
+        "status": "Available"
+    },
+    {
+        "projectId": 7,
+        "plotNo": "G-702",
+        "dimensions": "50x70",
+        "area": "3500",
+        "facing": "East",
+        "price": 10500000,
+        "status": "Available"
+    },
+    {
+        "projectId": 7,
+        "plotNo": "G-703",
+        "dimensions": "35x50",
+        "area": "1750",
+        "facing": "West",
+        "price": 5000000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 7,
+        "plotNo": "G-704",
+        "dimensions": "45x60",
+        "area": "2700",
+        "facing": "North",
+        "price": 8100000,
+        "status": "Available"
+    },
+    {
+        "projectId": 8,
+        "plotNo": "H-801",
+        "dimensions": "50x80",
+        "area": "4000",
+        "facing": "North",
+        "price": 10000000,
+        "status": "Available"
+    },
+    {
+        "projectId": 8,
+        "plotNo": "H-802",
+        "dimensions": "60x90",
+        "area": "5400",
+        "facing": "East",
+        "price": 13500000,
+        "status": "Sold"
+    },
+    {
+        "projectId": 8,
+        "plotNo": "H-803",
+        "dimensions": "40x70",
+        "area": "2800",
+        "facing": "North",
+        "price": 7000000,
+        "status": "Available"
+    },
+    {
+        "projectId": 8,
+        "plotNo": "H-804",
+        "dimensions": "55x75",
+        "area": "4125",
+        "facing": "West",
+        "price": 9500000,
+        "status": "Available"
+    }
+]

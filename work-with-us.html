@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work With Us - Premium Real Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER / NAVBAR -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                🏢 <span>Premium</span>Estates
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Our Projects</a></li>
+                <li><a href="vision-mission.html">Vision & Mission</a></li>
+                <li><a href="work-with-us.html">Work With Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="about-hero" style="margin-top: 70px;">
+        <div class="container">
+            <h1>Become Our Partner</h1>
+            <p>Join our team of successful real estate agents and grow your career</p>
+        </div>
+    </section>
+
+    <!-- WORK WITH US SECTION -->
+    <section class="work-with-us-section">
+        <div class="container">
+            <div class="work-intro">
+                <h2 class="section-title">Why Work With Us?</h2>
+                <p>Join India's fastest-growing real estate company and be part of a dynamic team that values excellence, integrity, and innovation. We provide the best platform for real estate professionals to thrive and succeed.</p>
+            </div>
+
+            <!-- BENEFITS GRID -->
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>High Commission</h3>
+                    <p>Earn attractive commissions on every successful deal with transparent payment structure</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3>Training & Support</h3>
+                    <p>Comprehensive training programs and ongoing support to enhance your skills</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Quality Leads</h3>
+                    <p>Access to verified leads and premium projects to maximize your success rate</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3>Career Growth</h3>
+                    <p>Clear career progression path with opportunities to grow and lead teams</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Professional Network</h3>
+                    <p>Connect with industry experts and build valuable professional relationships</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏆</div>
+                    <h3>Recognition & Rewards</h3>
+                    <p>Regular incentives, awards, and recognition for top performers</p>
+                </div>
+            </div>
+
+            <!-- REGISTRATION FORM -->
+            <div class="registration-form">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: var(--dark-blue);">Agent Registration Form</h2>
+                <form onsubmit="handleAgentRegistration(event)">
+                    <div class="form-group">
+                        <label for="agentName">Full Name *</label>
+                        <input type="text" id="agentName" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="agentPhone">Phone Number *</label>
+                        <input type="tel" id="agentPhone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                    </div>
+                    <div class="form-group">
+                        <label for="agentEmail">Email Address *</label>
+                        <input type="email" id="agentEmail" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="agentCity">City *</label>
+                        <input type="text" id="agentCity" required placeholder="Your city">
+                    </div>
+                    <div class="form-group">
+                        <label for="agentExperience">Experience in Real Estate *</label>
+                        <select id="agentExperience" required>
+                            <option value="">Select your experience</option>
+                            <option value="fresher">Fresher (No Experience)</option>
+                            <option value="0-1">0-1 Years</option>
+                            <option value="1-3">1-3 Years</option>
+                            <option value="3-5">3-5 Years</option>
+                            <option value="5+">5+ Years</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="agentMessage">Why Do You Want to Work With Us? *</label>
+                        <textarea id="agentMessage" required rows="5" placeholder="Tell us about your motivation and goals..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Premium Estates</h3>
+                <p>Your trusted partner in finding the perfect property. We offer premium plots and properties in prime locations with world-class amenities.</p>
+                <div class="social-icons">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="vision-mission.html">Vision & Mission</a></li>
+                    <li><a href="work-with-us.html">Work With Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul class="footer-links">
+                    <li>📞 +91 98765 43210</li>
+                    <li>📧 info@premiumestates.com</li>
+                    <li>📍 123 Business Park, City Center</li>
+                    <li>🕒 Mon - Sat: 9:00 AM - 6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Premium Estates. All Rights Reserved. | Designed with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

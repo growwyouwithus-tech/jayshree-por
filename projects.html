@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects - Premium Real Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER / NAVBAR -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                🏢 <span>Premium</span>Estates
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Our Projects</a></li>
+                <li><a href="vision-mission.html">Vision & Mission</a></li>
+                <li><a href="work-with-us.html">Work With Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="about-hero" style="margin-top: 70px;">
+        <div class="container">
+            <h1>Our Projects</h1>
+            <p>Explore our premium residential and commercial properties</p>
+        </div>
+    </section>
+
+    <!-- ALL PROJECTS SECTION -->
+    <section style="padding: 5rem 2rem;">
+        <div class="container">
+            <h2 class="section-title">All Available Projects</h2>
+            <p class="section-subtitle">Click on any project to view detailed plot information</p>
+            
+            <div class="projects-grid" id="allProjectsGrid">
+                <!-- Projects will be loaded dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Premium Estates</h3>
+                <p>Your trusted partner in finding the perfect property. We offer premium plots and properties in prime locations with world-class amenities.</p>
+                <div class="social-icons">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="vision-mission.html">Vision & Mission</a></li>
+                    <li><a href="work-with-us.html">Work With Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul class="footer-links">
+                    <li>📞 +91 98765 43210</li>
+                    <li>📧 info@premiumestates.com</li>
+                    <li>📍 123 Business Park, City Center</li>
+                    <li>🕒 Mon - Sat: 9:00 AM - 6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Premium Estates. All Rights Reserved. | Designed with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Load all projects
+        if (document.getElementById('allProjectsGrid')) {
+            displayAllProjects();
+        }
+    </script>
+</body>
+</html>
